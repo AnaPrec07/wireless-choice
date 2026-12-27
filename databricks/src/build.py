@@ -4,12 +4,7 @@ Runs as a serverless Lakeflow Job task. `spark` is provided by the runtime.
 """
 import csv
 import datetime as dt
-import json
 import sys
-import time
-import urllib.error
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 from pyspark.sql import SparkSession
@@ -45,15 +40,6 @@ def tag(securable, tags):
     spark.sql(f"ALTER {securable} SET TAGS ({pairs})")
 
 
-def pageviews(article, start, end):
-    title = urllib.parse.quote(article.replace(" ", "_"), safe="")
-    url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
-           f"en.wikipedia/all-access/user/{title}/daily/{start:%Y%m%d}/{end:%Y%m%d}")
-    req = urllib.request.Request(url, headers={"User-Agent": "wireless-choice-prototype/0.1"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)["items"]
-
-
 spark.sql(f"CREATE CATALOG IF NOT EXISTS {CATALOG}")
 for name, comment in SCHEMAS.items():
     spark.sql(f"CREATE SCHEMA IF NOT EXISTS {CATALOG}.{name} COMMENT '{comment}'")
@@ -78,23 +64,11 @@ write("reference.dim_source", sources,
       "Source registry. commercial_use controls what may be published",
       {"wc_domain": "reference", "wc_layer": "silver", "wc_data_status": "verified"})
 
-# Market: Wikipedia pageviews, last 90 days
-end = dt.date.today() - dt.timedelta(days=2)
-start = end - dt.timedelta(days=90)
-raw, failed = [], []
-for article in sorted({p["wikipedia_article"] for p in products if p["wikipedia_article"]}):
-    try:
-        for item in pageviews(article, start, end):
-            raw.append({"article": article,
-                        "view_date": dt.datetime.strptime(item["timestamp"][:8], "%Y%m%d").date(),
-                        "views": item["views"]})
-    except urllib.error.URLError as exc:
-        failed.append(f"{article}: {exc}")
-    time.sleep(1)
-for line in failed:
-    print("pageviews skipped ->", line)
-if not raw:
-    raise RuntimeError("No pageviews fetched; keeping the previous market tables")
+# Market: Wikipedia pageviews, fetched by fetch_pageviews.py
+raw = read_csv("pageviews.csv")
+for r in raw:
+    r["view_date"] = dt.date.fromisoformat(r["view_date"])
+    r["views"] = int(r["views"])
 write("market.bronze_wiki_pageviews", raw, "article string, view_date date, views long",
       "Raw daily Wikipedia pageviews",
       {"wc_domain": "market", "wc_layer": "bronze", "wc_data_status": "verified"})
