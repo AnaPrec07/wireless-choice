@@ -3,12 +3,12 @@
 {% block content %}
 <h1>All headphones</h1>
 <div class="scroll"><table>
-  <tr><th>Model</th><th>Style</th><th>Price</th><th>Battery</th><th>Wikipedia interest, 28 days</th></tr>
+  <tr><th>Model</th><th>Style</th><th>Price</th><th>Battery</th><th>Wikipedia views, 28 days</th></tr>
   {% for p in products %}
   <tr>
     <td><a href="{% url 'product' p.slug %}">{{ p }}</a></td>
-    <td>{{ p.form_factor }}</td><td>{{ p.price_tier }}</td><td>{{ p.battery_hours }} h</td>
-    <td>{% if p.buzz %}{{ p.buzz.views_28d }} views of “{{ p.buzz.article }}”{% else %}<span class="muted">no article</span>{% endif %}</td>
+    <td>{{ p.form_factor }}</td><td>{{ p.price_tier }}</td><td>{% if p.battery_hours %}{{ p.battery_hours|floatformat }} h{% endif %}</td>
+    <td>{% for b in p.buzz.all %}{{ b.value_28d|floatformat:0 }} for “{{ b.external_id }}”{% if b.match_grain != "model" %} <span class="muted">(whole product line)</span>{% endif %}{% empty %}<span class="muted">no article</span>{% endfor %}</td>
   </tr>
   {% endfor %}
 </table></div>

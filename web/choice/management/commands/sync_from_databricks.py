@@ -8,14 +8,18 @@ from django.conf import settings
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
 
-PRODUCT_COLUMNS = ("slug, brand, name, form_factor, price_tier, anc, battery_hours, "
-                   "ecosystem, specs_verified")
 QUERIES = {
-    "products": f"SELECT {PRODUCT_COLUMNS} FROM {{c}}.reference.dim_product ORDER BY slug",
-    "scores": "SELECT slug, aspect, score, source_count, is_publishable "
+    "products": "SELECT product_id AS slug, brand, model_name AS name, form_factor, price_tier, "
+                "anc, battery_hours, ecosystem, specs_verified, "
+                "COALESCE(amazon_asin, '') AS amazon_asin "
+                "FROM {c}.serving.gold_product ORDER BY slug",
+    "scores": "SELECT product_id AS slug, aspect_id AS aspect, score, source_count, "
+              "evidence_count, newest_evidence_on, confidence, is_publishable "
               "FROM {c}.serving.gold_scorecard ORDER BY slug, aspect",
-    "buzz": "SELECT slug, article, views_28d, views_prev_28d, as_of "
-            "FROM {c}.serving.gold_buzz ORDER BY slug",
+    "buzz": "SELECT product_id AS slug, source_id, metric, geo, match_grain, external_id, "
+            "value_28d, value_prev_28d, as_of FROM {c}.serving.gold_buzz ORDER BY slug",
+    "weights": "SELECT use_case, aspect_id AS aspect, weight "
+               "FROM {c}.reference.dim_use_case_weight ORDER BY use_case, aspect",
 }
 CASTS = {"BOOLEAN": lambda v: v == "true", "INT": int, "LONG": int, "DOUBLE": float}
 

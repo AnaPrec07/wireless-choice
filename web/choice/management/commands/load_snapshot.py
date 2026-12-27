@@ -4,7 +4,7 @@ from django.conf import settings
 from django.core.management.base import BaseCommand
 from django.db import transaction
 
-from choice.models import AspectScore, Buzz, Product
+from choice.models import AspectScore, Buzz, Product, UseCaseWeight
 
 
 class Command(BaseCommand):
@@ -16,6 +16,8 @@ class Command(BaseCommand):
         if not data["products"]:
             raise ValueError("Snapshot has no products; keeping current data")
         Product.objects.all().delete()  # cascades to scores and buzz
+        UseCaseWeight.objects.all().delete()
+        UseCaseWeight.objects.bulk_create(UseCaseWeight(**w) for w in data["weights"])
         ids = {}
         for p in data["products"]:
             ids[p["slug"]] = Product.objects.create(**p)

@@ -2,27 +2,30 @@
 
 ## Flow
 
-    Wikimedia API -> fetch_pageviews.py (your machine) -> CSV
-    CSVs -> Databricks job (serverless) -> Unity Catalog
+    Wikimedia API -> fetch_pageviews.py (your machine) -> raw JSON lines
+    input files -> Databricks job (serverless) -> Unity Catalog
     serving tables -> sync_from_databricks -> web/data/snapshot.json -> Django -> Lightsail
 
 The web server holds no Databricks credentials.
 
-## Data model (catalog `wireless_choice`)
+## Data model
 
-| Domain (schema) | Table | Grain |
-|---|---|---|
-| reference | dim_product | headphone model |
-| reference | dim_source | data source, with license status |
-| market | bronze_wiki_pageviews | article per day |
-| reviews | silver_aspect_scores | product, aspect, source |
-| serving | gold_scorecard | product, aspect, publishable flag |
-| serving | gold_buzz | product |
+See [data_model.md](data_model.md). Tables are defined in `databricks/model/schema.sql`.
+Domains: reference, market, reviews, commerce, serving. Governed tags: `wc_domain`, `wc_layer`,
+`wc_data_status`, plus one `wc_<domain>_domain` tag behind each Unity Catalog domain (Beta API).
 
-Governed tags: `wc_domain`, `wc_layer`, `wc_data_status` (sample, unverified, verified),
-plus one `wc_<domain>_domain` tag behind each Unity Catalog domain (a Beta API).
+**Publish gate:** `dim_source.can_publish` sets `is_publishable`. Production hides everything else.
 
-**Publish gate:** `dim_source.commercial_use` sets `is_publishable`. Production hides everything else.
+## Input files (`databricks/data/`)
+
+| File | Contents |
+|---|---|
+| products.csv, product_specs.csv | Models and their specs |
+| product_external.csv | Each product's name in each source (add Amazon ASINs here, source `amazon`) |
+| sources.csv | Sources and what each permits |
+| aspects.csv, use_case_weights.csv | Quiz ranking settings |
+| aspect_scores.csv | Scores (currently made up) |
+| pageviews_raw.jsonl | Written by fetch_pageviews.py |
 
 ## Run
 
@@ -42,8 +45,9 @@ Deploy: see the header of `deploy/lightsail.sh`.
 ## Before going public
 
 1. Replace `databricks/data/aspect_scores.csv` with real scores under a source marked
-   `commercial_use=true` (your own hands-on or editorial notes, source_id `editorial`).
-2. Check every spec in `products.csv` against the maker's page, then set `specs_verified`.
+   `can_publish=true` (your own hands-on or editorial notes, source_id `editorial`,
+   method `hands_on` or `editor`).
+2. Check every spec in `product_specs.csv` against the maker's page and fill in `verified_on`.
 3. Move off Databricks Free Edition if this workspace is on it (non-commercial only).
 
 ## Known gaps

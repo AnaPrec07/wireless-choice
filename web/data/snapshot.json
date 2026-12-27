@@ -7,9 +7,10 @@
    "form_factor": "earbuds",
    "price_tier": "budget",
    "anc": true,
-   "battery_hours": 8,
+   "battery_hours": 8.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "anker-space-one",
@@ -18,9 +19,10 @@
    "form_factor": "over-ear",
    "price_tier": "budget",
    "anc": true,
-   "battery_hours": 40,
+   "battery_hours": 40.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "apple-airpods-4-anc",
@@ -29,9 +31,10 @@
    "form_factor": "earbuds",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 4,
+   "battery_hours": 4.0,
    "ecosystem": "apple",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "apple-airpods-max",
@@ -40,9 +43,10 @@
    "form_factor": "over-ear",
    "price_tier": "premium",
    "anc": true,
-   "battery_hours": 20,
+   "battery_hours": 20.0,
    "ecosystem": "apple",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "apple-airpods-pro-3",
@@ -51,9 +55,10 @@
    "form_factor": "earbuds",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 8,
+   "battery_hours": 8.0,
    "ecosystem": "apple",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "beats-powerbeats-pro-2",
@@ -62,9 +67,10 @@
    "form_factor": "earbuds",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 8,
+   "battery_hours": 8.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "beats-studio-pro",
@@ -73,9 +79,10 @@
    "form_factor": "over-ear",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 24,
+   "battery_hours": 24.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "bose-qc-headphones",
@@ -84,9 +91,10 @@
    "form_factor": "over-ear",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 24,
+   "battery_hours": 24.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "bose-qc-ultra-headphones",
@@ -95,9 +103,10 @@
    "form_factor": "over-ear",
    "price_tier": "premium",
    "anc": true,
-   "battery_hours": 24,
+   "battery_hours": 24.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "google-pixel-buds-pro-2",
@@ -106,9 +115,10 @@
    "form_factor": "earbuds",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 8,
+   "battery_hours": 8.0,
    "ecosystem": "android",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "jbl-live-770nc",
@@ -117,9 +127,10 @@
    "form_factor": "over-ear",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 50,
+   "battery_hours": 50.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "jbl-tune-770nc",
@@ -128,9 +139,10 @@
    "form_factor": "over-ear",
    "price_tier": "budget",
    "anc": true,
-   "battery_hours": 44,
+   "battery_hours": 44.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "nothing-ear",
@@ -139,9 +151,10 @@
    "form_factor": "earbuds",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 5,
+   "battery_hours": 5.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "samsung-galaxy-buds3-pro",
@@ -150,9 +163,10 @@
    "form_factor": "earbuds",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 6,
+   "battery_hours": 6.0,
    "ecosystem": "android",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "sennheiser-accentum",
@@ -161,9 +175,10 @@
    "form_factor": "over-ear",
    "price_tier": "mid",
    "anc": true,
-   "battery_hours": 50,
+   "battery_hours": 50.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "sennheiser-momentum-4",
@@ -172,9 +187,10 @@
    "form_factor": "over-ear",
    "price_tier": "premium",
    "anc": true,
-   "battery_hours": 60,
+   "battery_hours": 60.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "sony-wf-1000xm5",
@@ -183,9 +199,10 @@
    "form_factor": "earbuds",
    "price_tier": "premium",
    "anc": true,
-   "battery_hours": 8,
+   "battery_hours": 8.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "sony-wh-1000xm5",
@@ -194,9 +211,10 @@
    "form_factor": "over-ear",
    "price_tier": "premium",
    "anc": true,
-   "battery_hours": 30,
+   "battery_hours": 30.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "sony-wh-1000xm6",
@@ -205,9 +223,10 @@
    "form_factor": "over-ear",
    "price_tier": "premium",
    "anc": true,
-   "battery_hours": 30,
+   "battery_hours": 30.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   },
   {
    "slug": "sony-wh-ch720n",
@@ -216,9 +235,10 @@
    "form_factor": "over-ear",
    "price_tier": "budget",
    "anc": true,
-   "battery_hours": 35,
+   "battery_hours": 35.0,
    "ecosystem": "any",
-   "specs_verified": false
+   "specs_verified": false,
+   "amazon_asin": ""
   }
  ],
  "scores": [
@@ -227,6 +247,9 @@
    "aspect": "anc",
    "score": 9.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -234,6 +257,9 @@
    "aspect": "battery",
    "score": 7.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -241,6 +267,9 @@
    "aspect": "comfort",
    "score": 7.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -248,6 +277,9 @@
    "aspect": "mic",
    "score": 6.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -255,6 +287,9 @@
    "aspect": "reliability",
    "score": 7.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -262,6 +297,9 @@
    "aspect": "sound",
    "score": 8.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -269,6 +307,9 @@
    "aspect": "anc",
    "score": 6.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -276,6 +317,9 @@
    "aspect": "battery",
    "score": 8.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -283,6 +327,9 @@
    "aspect": "comfort",
    "score": 8.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -290,6 +337,9 @@
    "aspect": "mic",
    "score": 8.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -297,6 +347,9 @@
    "aspect": "reliability",
    "score": 5.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -304,6 +357,9 @@
    "aspect": "sound",
    "score": 6.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -311,6 +367,9 @@
    "aspect": "anc",
    "score": 8.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -318,6 +377,9 @@
    "aspect": "battery",
    "score": 5.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -325,6 +387,9 @@
    "aspect": "comfort",
    "score": 8.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -332,6 +397,9 @@
    "aspect": "mic",
    "score": 6.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -339,6 +407,9 @@
    "aspect": "reliability",
    "score": 6.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -346,6 +417,9 @@
    "aspect": "sound",
    "score": 5.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -353,6 +427,9 @@
    "aspect": "anc",
    "score": 7.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -360,6 +437,9 @@
    "aspect": "battery",
    "score": 6.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -367,6 +447,9 @@
    "aspect": "comfort",
    "score": 6.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -374,6 +457,9 @@
    "aspect": "mic",
    "score": 5.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -381,6 +467,9 @@
    "aspect": "reliability",
    "score": 5.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -388,6 +477,9 @@
    "aspect": "sound",
    "score": 5.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -395,6 +487,9 @@
    "aspect": "anc",
    "score": 7.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -402,6 +497,9 @@
    "aspect": "battery",
    "score": 8.9,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -409,6 +507,9 @@
    "aspect": "comfort",
    "score": 5.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -416,6 +517,9 @@
    "aspect": "mic",
    "score": 7.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -423,6 +527,9 @@
    "aspect": "reliability",
    "score": 7.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -430,6 +537,9 @@
    "aspect": "sound",
    "score": 6.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -437,6 +547,9 @@
    "aspect": "anc",
    "score": 9.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -444,6 +557,9 @@
    "aspect": "battery",
    "score": 9.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -451,6 +567,9 @@
    "aspect": "comfort",
    "score": 6.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -458,6 +577,9 @@
    "aspect": "mic",
    "score": 7.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -465,6 +587,9 @@
    "aspect": "reliability",
    "score": 7.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -472,6 +597,9 @@
    "aspect": "sound",
    "score": 6.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -479,6 +607,9 @@
    "aspect": "anc",
    "score": 5.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -486,6 +617,9 @@
    "aspect": "battery",
    "score": 7.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -493,6 +627,9 @@
    "aspect": "comfort",
    "score": 7.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -500,6 +637,9 @@
    "aspect": "mic",
    "score": 5.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -507,6 +647,9 @@
    "aspect": "reliability",
    "score": 5.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -514,6 +657,9 @@
    "aspect": "sound",
    "score": 8.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -521,6 +667,9 @@
    "aspect": "anc",
    "score": 9.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -528,6 +677,9 @@
    "aspect": "battery",
    "score": 8.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -535,6 +687,9 @@
    "aspect": "comfort",
    "score": 8.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -542,6 +697,9 @@
    "aspect": "mic",
    "score": 8.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -549,6 +707,9 @@
    "aspect": "reliability",
    "score": 5.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -556,6 +717,9 @@
    "aspect": "sound",
    "score": 5.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -563,6 +727,9 @@
    "aspect": "anc",
    "score": 9.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -570,6 +737,9 @@
    "aspect": "battery",
    "score": 9.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -577,6 +747,9 @@
    "aspect": "comfort",
    "score": 5.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -584,6 +757,9 @@
    "aspect": "mic",
    "score": 6.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -591,6 +767,9 @@
    "aspect": "reliability",
    "score": 8.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -598,6 +777,9 @@
    "aspect": "sound",
    "score": 5.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -605,6 +787,9 @@
    "aspect": "anc",
    "score": 6.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -612,6 +797,9 @@
    "aspect": "battery",
    "score": 8.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -619,6 +807,9 @@
    "aspect": "comfort",
    "score": 5.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -626,6 +817,9 @@
    "aspect": "mic",
    "score": 8.9,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -633,6 +827,9 @@
    "aspect": "reliability",
    "score": 6.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -640,6 +837,9 @@
    "aspect": "sound",
    "score": 5.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -647,6 +847,9 @@
    "aspect": "anc",
    "score": 7.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -654,6 +857,9 @@
    "aspect": "battery",
    "score": 5.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -661,6 +867,9 @@
    "aspect": "comfort",
    "score": 5.9,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -668,6 +877,9 @@
    "aspect": "mic",
    "score": 8.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -675,6 +887,9 @@
    "aspect": "reliability",
    "score": 5.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -682,6 +897,9 @@
    "aspect": "sound",
    "score": 7.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -689,6 +907,9 @@
    "aspect": "anc",
    "score": 6.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -696,6 +917,9 @@
    "aspect": "battery",
    "score": 7.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -703,6 +927,9 @@
    "aspect": "comfort",
    "score": 8.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -710,6 +937,9 @@
    "aspect": "mic",
    "score": 7.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -717,6 +947,9 @@
    "aspect": "reliability",
    "score": 5.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -724,6 +957,9 @@
    "aspect": "sound",
    "score": 7.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -731,6 +967,9 @@
    "aspect": "anc",
    "score": 8.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -738,6 +977,9 @@
    "aspect": "battery",
    "score": 5.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -745,6 +987,9 @@
    "aspect": "comfort",
    "score": 8.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -752,6 +997,9 @@
    "aspect": "mic",
    "score": 7.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -759,6 +1007,9 @@
    "aspect": "reliability",
    "score": 6.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -766,6 +1017,9 @@
    "aspect": "sound",
    "score": 8.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -773,6 +1027,9 @@
    "aspect": "anc",
    "score": 5.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -780,6 +1037,9 @@
    "aspect": "battery",
    "score": 8.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -787,6 +1047,9 @@
    "aspect": "comfort",
    "score": 9.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -794,6 +1057,9 @@
    "aspect": "mic",
    "score": 8.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -801,6 +1067,9 @@
    "aspect": "reliability",
    "score": 8.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -808,6 +1077,9 @@
    "aspect": "sound",
    "score": 8.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -815,6 +1087,9 @@
    "aspect": "anc",
    "score": 7.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -822,6 +1097,9 @@
    "aspect": "battery",
    "score": 8.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -829,6 +1107,9 @@
    "aspect": "comfort",
    "score": 6.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -836,6 +1117,9 @@
    "aspect": "mic",
    "score": 6.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -843,6 +1127,9 @@
    "aspect": "reliability",
    "score": 5.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -850,6 +1137,9 @@
    "aspect": "sound",
    "score": 5.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -857,6 +1147,9 @@
    "aspect": "anc",
    "score": 5.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -864,6 +1157,9 @@
    "aspect": "battery",
    "score": 7.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -871,6 +1167,9 @@
    "aspect": "comfort",
    "score": 6.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -878,6 +1177,9 @@
    "aspect": "mic",
    "score": 8.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -885,6 +1187,9 @@
    "aspect": "reliability",
    "score": 8.9,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -892,6 +1197,9 @@
    "aspect": "sound",
    "score": 7.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -899,6 +1207,9 @@
    "aspect": "anc",
    "score": 6.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -906,6 +1217,9 @@
    "aspect": "battery",
    "score": 6.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -913,6 +1227,9 @@
    "aspect": "comfort",
    "score": 7.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -920,6 +1237,9 @@
    "aspect": "mic",
    "score": 6.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -927,6 +1247,9 @@
    "aspect": "reliability",
    "score": 8.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -934,6 +1257,9 @@
    "aspect": "sound",
    "score": 9.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -941,6 +1267,9 @@
    "aspect": "anc",
    "score": 9.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -948,6 +1277,9 @@
    "aspect": "battery",
    "score": 6.2,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -955,6 +1287,9 @@
    "aspect": "comfort",
    "score": 6.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -962,6 +1297,9 @@
    "aspect": "mic",
    "score": 8.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -969,6 +1307,9 @@
    "aspect": "reliability",
    "score": 8.4,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -976,6 +1317,9 @@
    "aspect": "sound",
    "score": 5.0,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -983,6 +1327,9 @@
    "aspect": "anc",
    "score": 7.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -990,6 +1337,9 @@
    "aspect": "battery",
    "score": 6.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -997,6 +1347,9 @@
    "aspect": "comfort",
    "score": 6.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1004,6 +1357,9 @@
    "aspect": "mic",
    "score": 8.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1011,6 +1367,9 @@
    "aspect": "reliability",
    "score": 8.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1018,6 +1377,9 @@
    "aspect": "sound",
    "score": 7.7,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1025,6 +1387,9 @@
    "aspect": "anc",
    "score": 5.5,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1032,6 +1397,9 @@
    "aspect": "battery",
    "score": 7.1,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1039,6 +1407,9 @@
    "aspect": "comfort",
    "score": 8.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1046,6 +1417,9 @@
    "aspect": "mic",
    "score": 8.3,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1053,6 +1427,9 @@
    "aspect": "reliability",
    "score": 6.6,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   },
   {
@@ -1060,44 +1437,139 @@
    "aspect": "sound",
    "score": 7.8,
    "source_count": 1,
+   "evidence_count": 1,
+   "newest_evidence_on": "2026-12-27",
+   "confidence": "low",
    "is_publishable": false
   }
  ],
  "buzz": [
   {
    "slug": "apple-airpods-4-anc",
-   "article": "AirPods",
-   "views_28d": 14113,
-   "views_prev_28d": 14778,
+   "source_id": "wikipedia_pageviews",
+   "metric": "pageviews",
+   "geo": "GLOBAL",
+   "match_grain": "product_line",
+   "external_id": "AirPods",
+   "value_28d": 14113.0,
+   "value_prev_28d": 14778.0,
    "as_of": "2026-12-25"
   },
   {
    "slug": "apple-airpods-max",
-   "article": "AirPods Max",
-   "views_28d": 4670,
-   "views_prev_28d": 4593,
+   "source_id": "wikipedia_pageviews",
+   "metric": "pageviews",
+   "geo": "GLOBAL",
+   "match_grain": "model",
+   "external_id": "AirPods Max",
+   "value_28d": 4670.0,
+   "value_prev_28d": 4593.0,
    "as_of": "2026-12-25"
   },
   {
    "slug": "apple-airpods-pro-3",
-   "article": "AirPods Pro",
-   "views_28d": 12358,
-   "views_prev_28d": 13146,
+   "source_id": "wikipedia_pageviews",
+   "metric": "pageviews",
+   "geo": "GLOBAL",
+   "match_grain": "product_line",
+   "external_id": "AirPods Pro",
+   "value_28d": 12358.0,
+   "value_prev_28d": 13146.0,
    "as_of": "2026-12-25"
   },
   {
    "slug": "google-pixel-buds-pro-2",
-   "article": "Pixel Buds",
-   "views_28d": 1403,
-   "views_prev_28d": 1361,
+   "source_id": "wikipedia_pageviews",
+   "metric": "pageviews",
+   "geo": "GLOBAL",
+   "match_grain": "product_line",
+   "external_id": "Pixel Buds",
+   "value_28d": 1403.0,
+   "value_prev_28d": 1361.0,
    "as_of": "2026-12-25"
   },
   {
    "slug": "samsung-galaxy-buds3-pro",
-   "article": "Samsung Galaxy Buds",
-   "views_28d": 798,
-   "views_prev_28d": 810,
+   "source_id": "wikipedia_pageviews",
+   "metric": "pageviews",
+   "geo": "GLOBAL",
+   "match_grain": "product_line",
+   "external_id": "Samsung Galaxy Buds",
+   "value_28d": 798.0,
+   "value_prev_28d": 810.0,
    "as_of": "2026-12-25"
+  }
+ ],
+ "weights": [
+  {
+   "use_case": "commute",
+   "aspect": "anc",
+   "weight": 3
+  },
+  {
+   "use_case": "commute",
+   "aspect": "battery",
+   "weight": 2
+  },
+  {
+   "use_case": "commute",
+   "aspect": "comfort",
+   "weight": 1
+  },
+  {
+   "use_case": "commute",
+   "aspect": "sound",
+   "weight": 1
+  },
+  {
+   "use_case": "gym",
+   "aspect": "battery",
+   "weight": 1
+  },
+  {
+   "use_case": "gym",
+   "aspect": "comfort",
+   "weight": 2
+  },
+  {
+   "use_case": "gym",
+   "aspect": "reliability",
+   "weight": 3
+  },
+  {
+   "use_case": "gym",
+   "aspect": "sound",
+   "weight": 1
+  },
+  {
+   "use_case": "music",
+   "aspect": "comfort",
+   "weight": 2
+  },
+  {
+   "use_case": "music",
+   "aspect": "sound",
+   "weight": 4
+  },
+  {
+   "use_case": "work",
+   "aspect": "anc",
+   "weight": 1
+  },
+  {
+   "use_case": "work",
+   "aspect": "battery",
+   "weight": 1
+  },
+  {
+   "use_case": "work",
+   "aspect": "comfort",
+   "weight": 3
+  },
+  {
+   "use_case": "work",
+   "aspect": "mic",
+   "weight": 3
   }
  ]
 }

@@ -1,0 +1,15 @@
+use_case,aspect_id,weight
+commute,anc,3
+commute,battery,2
+commute,comfort,1
+commute,sound,1
+work,mic,3
+work,comfort,3
+work,anc,1
+work,battery,1
+gym,reliability,3
+gym,comfort,2
+gym,battery,1
+gym,sound,1
+music,sound,4
+music,comfort,2

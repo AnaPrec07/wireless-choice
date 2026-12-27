@@ -1,0 +1,6 @@
+product_id,source_id,external_id,match_grain,verified_on
+apple-airpods-pro-3,wikipedia_pageviews,AirPods Pro,product_line,
+apple-airpods-max,wikipedia_pageviews,AirPods Max,model,
+apple-airpods-4-anc,wikipedia_pageviews,AirPods,product_line,
+samsung-galaxy-buds3-pro,wikipedia_pageviews,Samsung Galaxy Buds,product_line,
+google-pixel-buds-pro-2,wikipedia_pageviews,Pixel Buds,product_line,

@@ -7,7 +7,7 @@ from django.http import HttpResponse, HttpResponseRedirect
 from django.shortcuts import get_object_or_404, render
 
 from .forms import QuizForm
-from .models import ASPECTS, AspectScore, OutboundClick, Product
+from .models import ASPECTS, AspectScore, Product, SiteEvent, UseCaseWeight
 from .recommender import recommend
 
 log = logging.getLogger("choice")
@@ -36,24 +36,35 @@ def visible_scores(**filters):
     return result
 
 
+def record(event_type, request, **fields):
+    campaign = clean_campaign(request)
+    SiteEvent.objects.create(event_type=event_type, campaign=campaign, **fields)
+    log.info("%s campaign=%s %s", event_type, campaign,
+             " ".join(f"{k}={v}" for k, v in fields.items()))
+
+
 def home(request):
     answered = any(name in request.GET for name in QuizForm.base_fields)
     form = QuizForm(request.GET if answered else None)
-    if clean_campaign(request) and not answered:
-        log.info("campaign_visit campaign=%s", clean_campaign(request))
     results = None
+    if clean_campaign(request) and not answered:
+        record("campaign_visit", request)
     if form.is_bound and form.is_valid():
-        results = recommend(Product.objects.all(), visible_scores(), **form.cleaned_data)
+        answers = dict(form.cleaned_data)
+        use = answers.pop("use")
+        weights = dict(UseCaseWeight.objects.filter(use_case=use).values_list("aspect", "weight"))
+        results = recommend(Product.objects.all(), visible_scores(), weights, **answers)
+        record("quiz_completed", request, use_case=use, **answers)
     return render(request, "choice/home.html", {"form": form, "results": results})
 
 
 def catalog(request):
-    products = Product.objects.select_related("buzz")
+    products = Product.objects.prefetch_related("buzz")
     return render(request, "choice/catalog.html", {"products": products})
 
 
 def product_detail(request, slug):
-    product = get_object_or_404(Product.objects.select_related("buzz"), slug=slug)
+    product = get_object_or_404(Product, slug=slug)
     scores = visible_scores(product=product).get(product.id, {})
     rows = [(label, scores.get(key)) for key, label in ASPECTS.items()]
     return render(request, "choice/product.html",
@@ -62,13 +73,12 @@ def product_detail(request, slug):
 
 def go(request, slug):
     product = get_object_or_404(Product, slug=slug)
-    campaign = clean_campaign(request)
-    OutboundClick.objects.create(slug=slug, campaign=campaign)
-    log.info("outbound_click slug=%s campaign=%s", slug, campaign)
-    query = {"k": str(product)}
-    if settings.AMAZON_ASSOCIATE_TAG:
-        query["tag"] = settings.AMAZON_ASSOCIATE_TAG
-    return HttpResponseRedirect("https://www.amazon.com/s?" + urlencode(query))
+    record("outbound_click", request, slug=slug)
+    tag = {"tag": settings.AMAZON_ASSOCIATE_TAG} if settings.AMAZON_ASSOCIATE_TAG else {}
+    if product.amazon_asin:
+        url = f"https://www.amazon.com/dp/{product.amazon_asin}"
+        return HttpResponseRedirect(url + ("?" + urlencode(tag) if tag else ""))
+    return HttpResponseRedirect("https://www.amazon.com/s?" + urlencode({"k": str(product), **tag}))
 
 
 def methodology(request):

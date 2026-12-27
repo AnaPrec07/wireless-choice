@@ -1,7 +1,11 @@
-source_id,name,kind,url,license_status,commercial_use
-wikipedia_pageviews,Wikimedia Pageviews API,buzz,https://wikimedia.org/api/rest_v1/,open,true
-sample_scores,Made-up development scores,quality,,sample,false
-editorial,Wireless Choice hands-on and editorial notes,quality,,owned,true
-youtube,YouTube Data API,quality,https://developers.google.com/youtube,pending,false
-google_trends,Google Trends API (alpha),buzz,https://developers.google.com/search/apis/trends,pending,false
-rtings,RTINGS,quality,https://www.rtings.com,pending,false
+source_id,name,kind,license_status,can_publish,can_derive,can_use_ai,retention_days,terms_url,terms_checked_on
+wikipedia_pageviews,Wikimedia Pageviews API,demand,open,true,true,true,,https://wikimedia.org/api/rest_v1/,
+editorial,Wireless Choice notes and spec entry,quality,owned,true,true,true,,,
+sample_scores,Made-up development scores,quality,sample,false,true,false,,,
+manufacturer,Manufacturer product pages,spec,link_only,true,false,false,,,
+youtube,YouTube Data API,quality,pending,false,false,false,30,https://developers.google.com/youtube/terms/developer-policies,
+google_trends,Google Trends API (alpha),demand,pending,false,false,false,,https://developers.google.com/search/apis/trends,
+search_console,Google Search Console,demand,pending,false,false,false,,,
+rtings,RTINGS,quality,link_only,false,false,false,,https://www.rtings.com,
+amazon,Amazon links,behavior,link_only,false,false,false,,https://affiliate-program.amazon.com/help/operating/policies,
+site_events,Wireless Choice site events,behavior,owned,false,true,false,,,

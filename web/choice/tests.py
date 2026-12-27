@@ -1,6 +1,6 @@
 from django.test import TestCase, override_settings
 
-from .models import AspectScore, OutboundClick, Product
+from .models import AspectScore, Product, SiteEvent, UseCaseWeight
 from .recommender import weighted_score
 
 
@@ -15,8 +15,9 @@ QUIZ = {"use": "music", "budget": "mid", "form_factor": "any", "phone": "android
 
 class RecommenderTests(TestCase):
     def test_missing_aspects_lower_coverage(self):
-        self.assertEqual(weighted_score({"sound": 8}, "music"), (8.0, 4 / 6))
-        self.assertEqual(weighted_score({}, "music"), (None, 0.0))
+        weights = {"sound": 4, "comfort": 2}
+        self.assertEqual(weighted_score({"sound": 8}, weights), (8.0, 4 / 6))
+        self.assertEqual(weighted_score({}, weights), (None, 0.0))
 
     def test_budget_and_phone_filters(self):
         make("ok")
@@ -49,7 +50,7 @@ class OutboundTests(TestCase):
         response = self.client.get("/go/x/", {"c": "Flyer<1>"})
         self.assertTrue(response["Location"].startswith("https://www.amazon.com/s?"))
         self.assertIn("tag=mytag-20", response["Location"])
-        self.assertEqual(OutboundClick.objects.get().campaign, "flyer1")
+        self.assertEqual(SiteEvent.objects.get(event_type="outbound_click").campaign, "flyer1")
 
     def test_unknown_product_is_404(self):
         self.assertEqual(self.client.get("/go/nope/").status_code, 404)
@@ -59,3 +60,17 @@ class OutboundTests(TestCase):
         self.assertContains(self.client.get("/", {"c": "uvu"}), 'name="c" value="uvu"')
         self.assertIsNone(self.client.get("/", {"c": "uvu"}).context["results"])
         self.assertContains(self.client.get("/", {**QUIZ, "c": "uvu"}), "/go/x/?c=uvu")
+
+    def test_asin_links_to_the_product(self):
+        make("x", amazon_asin="B000000000")
+        self.assertEqual(self.client.get("/go/x/")["Location"], "https://www.amazon.com/dp/B000000000")
+
+    def test_quiz_is_recorded_and_weights_come_from_data(self):
+        UseCaseWeight.objects.create(use_case="music", aspect="sound", weight=1)
+        for slug, score in (("low", 5.0), ("high", 9.0)):
+            AspectScore.objects.create(product=make(slug), aspect="sound", score=score,
+                                       source_count=1, is_publishable=True)
+        results = self.client.get("/", QUIZ).context["results"]
+        self.assertEqual([r["product"].slug for r in results], ["high", "low"])
+        event = SiteEvent.objects.get()
+        self.assertEqual((event.event_type, event.use_case), ("quiz_completed", "music"))

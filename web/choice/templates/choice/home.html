@@ -16,7 +16,7 @@
     <li class="card">
       <div>
         <h3><a href="{% url 'product' r.product.slug %}{% if campaign %}?c={{ campaign }}{% endif %}">{{ r.product }}</a></h3>
-        <p>{{ r.product.form_factor|capfirst }} · {{ r.product.price_tier }} · {{ r.product.battery_hours }} h battery</p>
+        <p>{{ r.product.form_factor|capfirst }} · {{ r.product.price_tier }} · {% if r.product.battery_hours %}{{ r.product.battery_hours|floatformat }} h battery{% else %}battery life unknown{% endif %}</p>
         {% if r.strengths %}<p class="muted">Strongest for you: {{ r.strengths|join:", " }}</p>{% endif %}
       </div>
       <div class="side">

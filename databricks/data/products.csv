@@ -1,21 +1,21 @@
-slug,brand,name,form_factor,price_tier,anc,battery_hours,ecosystem,wikipedia_article
-sony-wh-1000xm6,Sony,WH-1000XM6,over-ear,premium,true,30,any,
-sony-wh-1000xm5,Sony,WH-1000XM5,over-ear,premium,true,30,any,
-sony-wf-1000xm5,Sony,WF-1000XM5,earbuds,premium,true,8,any,
-sony-wh-ch720n,Sony,WH-CH720N,over-ear,budget,true,35,any,
-bose-qc-ultra-headphones,Bose,QuietComfort Ultra Headphones,over-ear,premium,true,24,any,
-bose-qc-headphones,Bose,QuietComfort Headphones,over-ear,mid,true,24,any,
-apple-airpods-pro-3,Apple,AirPods Pro 3,earbuds,mid,true,8,apple,AirPods Pro
-apple-airpods-max,Apple,AirPods Max,over-ear,premium,true,20,apple,AirPods Max
-apple-airpods-4-anc,Apple,AirPods 4 (ANC),earbuds,mid,true,4,apple,AirPods
-samsung-galaxy-buds3-pro,Samsung,Galaxy Buds3 Pro,earbuds,mid,true,6,android,Samsung Galaxy Buds
-google-pixel-buds-pro-2,Google,Pixel Buds Pro 2,earbuds,mid,true,8,android,Pixel Buds
-sennheiser-momentum-4,Sennheiser,Momentum 4 Wireless,over-ear,premium,true,60,any,
-sennheiser-accentum,Sennheiser,Accentum Wireless,over-ear,mid,true,50,any,
-beats-studio-pro,Beats,Studio Pro,over-ear,mid,true,24,any,
-beats-powerbeats-pro-2,Beats,Powerbeats Pro 2,earbuds,mid,true,8,any,
-jbl-live-770nc,JBL,Live 770NC,over-ear,mid,true,50,any,
-jbl-tune-770nc,JBL,Tune 770NC,over-ear,budget,true,44,any,
-anker-space-one,Anker,Soundcore Space One,over-ear,budget,true,40,any,
-anker-liberty-4-nc,Anker,Soundcore Liberty 4 NC,earbuds,budget,true,8,any,
-nothing-ear,Nothing,Ear,earbuds,mid,true,5,any,
+product_id,brand,model_name,product_line,form_factor,price_tier,released_on,successor_product_id,is_active
+sony-wh-1000xm6,Sony,WH-1000XM6,Sony 1000X / WH,over-ear,premium,,,true
+sony-wh-1000xm5,Sony,WH-1000XM5,Sony 1000X / WH,over-ear,premium,,,true
+sony-wf-1000xm5,Sony,WF-1000XM5,,earbuds,premium,,,true
+sony-wh-ch720n,Sony,WH-CH720N,Sony 1000X / WH,over-ear,budget,,,true
+bose-qc-ultra-headphones,Bose,QuietComfort Ultra Headphones,Bose QuietComfort,over-ear,premium,,,true
+bose-qc-headphones,Bose,QuietComfort Headphones,Bose QuietComfort,over-ear,mid,,,true
+apple-airpods-pro-3,Apple,AirPods Pro 3,AirPods,earbuds,mid,,,true
+apple-airpods-max,Apple,AirPods Max,AirPods,over-ear,premium,,,true
+apple-airpods-4-anc,Apple,AirPods 4 (ANC),AirPods,earbuds,mid,,,true
+samsung-galaxy-buds3-pro,Samsung,Galaxy Buds3 Pro,Galaxy Buds,earbuds,mid,,,true
+google-pixel-buds-pro-2,Google,Pixel Buds Pro 2,Pixel Buds,earbuds,mid,,,true
+sennheiser-momentum-4,Sennheiser,Momentum 4 Wireless,,over-ear,premium,,,true
+sennheiser-accentum,Sennheiser,Accentum Wireless,,over-ear,mid,,,true
+beats-studio-pro,Beats,Studio Pro,,over-ear,mid,,,true
+beats-powerbeats-pro-2,Beats,Powerbeats Pro 2,,earbuds,mid,,,true
+jbl-live-770nc,JBL,Live 770NC,,over-ear,mid,,,true
+jbl-tune-770nc,JBL,Tune 770NC,,over-ear,budget,,,true
+anker-space-one,Anker,Soundcore Space One,,over-ear,budget,,,true
+anker-liberty-4-nc,Anker,Soundcore Liberty 4 NC,,earbuds,budget,,,true
+nothing-ear,Nothing,Ear,,earbuds,mid,,,true
