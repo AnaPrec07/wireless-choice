@@ -1,0 +1,21 @@
+{% extends "choice/base.html" %}
+{% block title %}{{ product }} review summary | Wireless Choice{% endblock %}
+{% block content %}
+<h1>{{ product }}</h1>
+<p>{{ product.form_factor|capfirst }} · {{ product.price_tier }} · {{ product.battery_hours }} h battery{% if product.anc %} · noise cancelling{% endif %}</p>
+{% if not product.specs_verified %}<p class="muted">Specs not yet checked against the maker's page.</p>{% endif %}
+{% if is_associate %}<p class="muted">We earn a commission if you buy through Amazon links.</p>{% endif %}
+<p><a class="button" href="{% url 'go' product.slug %}{% if campaign %}?c={{ campaign }}{% endif %}" rel="sponsored nofollow noopener">Check price on Amazon</a></p>
+<h2>Quality</h2>
+{% if has_scores %}
+<div class="scroll"><table>
+  {% for label, score in rows %}
+  <tr><th>{{ label }}</th><td>{% if score is not None %}<meter min="0" max="10" value="{{ score }}"></meter> {{ score }}{% else %}<span class="muted">no data</span>{% endif %}</td></tr>
+  {% endfor %}
+</table></div>
+{% else %}<p>We haven't rated this one yet. We would rather show nothing than guess.</p>{% endif %}
+{% if product.buzz %}
+<h2>Buzz</h2>
+<p>The Wikipedia article “{{ product.buzz.article }}” had {{ product.buzz.views_28d }} views in the 28 days to {{ product.buzz.as_of }}{% if product.buzz.change_percent is not None %} ({{ product.buzz.change_percent }}% against the 28 days before){% endif %}. It measures interest, not quality, and may cover a whole product line.</p>
+{% endif %}
+{% endblock %}

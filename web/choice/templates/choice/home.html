@@ -1,0 +1,32 @@
+{% extends "choice/base.html" %}
+{% block content %}
+<h1>Which wireless headphones fit you?</h1>
+<p class="lede">Four questions. No sign-up.</p>
+<form method="get" class="quiz">
+  {% if campaign %}<input type="hidden" name="c" value="{{ campaign }}">{% endif %}
+  {% for field in form %}<label>{{ field.label }}{{ field }}</label>{% endfor %}
+  <button type="submit">Show my matches</button>
+</form>
+{% if form.errors %}<p role="alert">Choose an answer for each question.</p>{% endif %}
+{% if results is not None %}
+  <h2>Your matches</h2>
+  {% if is_associate %}<p class="muted">We earn a commission if you buy through Amazon links.</p>{% endif %}
+  <ol class="cards">
+  {% for r in results %}
+    <li class="card">
+      <div>
+        <h3><a href="{% url 'product' r.product.slug %}{% if campaign %}?c={{ campaign }}{% endif %}">{{ r.product }}</a></h3>
+        <p>{{ r.product.form_factor|capfirst }} · {{ r.product.price_tier }} · {{ r.product.battery_hours }} h battery</p>
+        {% if r.strengths %}<p class="muted">Strongest for you: {{ r.strengths|join:", " }}</p>{% endif %}
+      </div>
+      <div class="side">
+        {% if r.score %}<span class="score">{{ r.score }}<small>/10</small></span>{% else %}<span class="muted">Not yet rated</span>{% endif %}
+        <a class="button" href="{% url 'go' r.product.slug %}{% if campaign %}?c={{ campaign }}{% endif %}" rel="sponsored nofollow noopener">Check price on Amazon</a>
+      </div>
+    </li>
+  {% empty %}
+    <li class="card">Nothing matches all four answers. Try a higher budget or another style.</li>
+  {% endfor %}
+  </ol>
+{% endif %}
+{% endblock %}

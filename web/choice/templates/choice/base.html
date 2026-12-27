@@ -1,0 +1,22 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Wireless Choice{% endblock %}</title>
+  <meta name="description" content="{% block description %}Find wireless headphones that fit how you actually listen.{% endblock %}">
+  <link rel="stylesheet" href="{% static 'choice/style.css' %}">
+</head>
+<body>
+  {% if sample_mode %}<p class="banner">Development mode: every score here is made up. Do not share or rely on it.</p>{% endif %}
+  <header>
+    <a class="logo" href="{% url 'home' %}">wireless<b>choice</b></a>
+    <nav><a href="{% url 'catalog' %}">All headphones</a> <a href="{% url 'methodology' %}">How we score</a></nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>
+    {% if is_associate %}<p>As an Amazon Associate I earn from qualifying purchases.</p>{% endif %}
+    <p><a href="{% url 'disclosure' %}">Disclosure and privacy</a>. Buzz data: Wikimedia pageviews.</p>
+  </footer>
+</body>
+</html>

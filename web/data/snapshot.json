@@ -1,0 +1,1103 @@
+{
+ "products": [
+  {
+   "slug": "anker-liberty-4-nc",
+   "brand": "Anker",
+   "name": "Soundcore Liberty 4 NC",
+   "form_factor": "earbuds",
+   "price_tier": "budget",
+   "anc": true,
+   "battery_hours": 8,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "anker-space-one",
+   "brand": "Anker",
+   "name": "Soundcore Space One",
+   "form_factor": "over-ear",
+   "price_tier": "budget",
+   "anc": true,
+   "battery_hours": 40,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "brand": "Apple",
+   "name": "AirPods 4 (ANC)",
+   "form_factor": "earbuds",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 4,
+   "ecosystem": "apple",
+   "specs_verified": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "brand": "Apple",
+   "name": "AirPods Max",
+   "form_factor": "over-ear",
+   "price_tier": "premium",
+   "anc": true,
+   "battery_hours": 20,
+   "ecosystem": "apple",
+   "specs_verified": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "brand": "Apple",
+   "name": "AirPods Pro 3",
+   "form_factor": "earbuds",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 8,
+   "ecosystem": "apple",
+   "specs_verified": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "brand": "Beats",
+   "name": "Powerbeats Pro 2",
+   "form_factor": "earbuds",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 8,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "brand": "Beats",
+   "name": "Studio Pro",
+   "form_factor": "over-ear",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 24,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "brand": "Bose",
+   "name": "QuietComfort Headphones",
+   "form_factor": "over-ear",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 24,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "brand": "Bose",
+   "name": "QuietComfort Ultra Headphones",
+   "form_factor": "over-ear",
+   "price_tier": "premium",
+   "anc": true,
+   "battery_hours": 24,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "brand": "Google",
+   "name": "Pixel Buds Pro 2",
+   "form_factor": "earbuds",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 8,
+   "ecosystem": "android",
+   "specs_verified": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "brand": "JBL",
+   "name": "Live 770NC",
+   "form_factor": "over-ear",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 50,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "brand": "JBL",
+   "name": "Tune 770NC",
+   "form_factor": "over-ear",
+   "price_tier": "budget",
+   "anc": true,
+   "battery_hours": 44,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "nothing-ear",
+   "brand": "Nothing",
+   "name": "Ear",
+   "form_factor": "earbuds",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 5,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "brand": "Samsung",
+   "name": "Galaxy Buds3 Pro",
+   "form_factor": "earbuds",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 6,
+   "ecosystem": "android",
+   "specs_verified": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "brand": "Sennheiser",
+   "name": "Accentum Wireless",
+   "form_factor": "over-ear",
+   "price_tier": "mid",
+   "anc": true,
+   "battery_hours": 50,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "brand": "Sennheiser",
+   "name": "Momentum 4 Wireless",
+   "form_factor": "over-ear",
+   "price_tier": "premium",
+   "anc": true,
+   "battery_hours": 60,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "brand": "Sony",
+   "name": "WF-1000XM5",
+   "form_factor": "earbuds",
+   "price_tier": "premium",
+   "anc": true,
+   "battery_hours": 8,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "brand": "Sony",
+   "name": "WH-1000XM5",
+   "form_factor": "over-ear",
+   "price_tier": "premium",
+   "anc": true,
+   "battery_hours": 30,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "brand": "Sony",
+   "name": "WH-1000XM6",
+   "form_factor": "over-ear",
+   "price_tier": "premium",
+   "anc": true,
+   "battery_hours": 30,
+   "ecosystem": "any",
+   "specs_verified": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "brand": "Sony",
+   "name": "WH-CH720N",
+   "form_factor": "over-ear",
+   "price_tier": "budget",
+   "anc": true,
+   "battery_hours": 35,
+   "ecosystem": "any",
+   "specs_verified": false
+  }
+ ],
+ "scores": [
+  {
+   "slug": "anker-liberty-4-nc",
+   "aspect": "anc",
+   "score": 9.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-liberty-4-nc",
+   "aspect": "battery",
+   "score": 7.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-liberty-4-nc",
+   "aspect": "comfort",
+   "score": 7.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-liberty-4-nc",
+   "aspect": "mic",
+   "score": 6.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-liberty-4-nc",
+   "aspect": "reliability",
+   "score": 7.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-liberty-4-nc",
+   "aspect": "sound",
+   "score": 8.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-space-one",
+   "aspect": "anc",
+   "score": 6.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-space-one",
+   "aspect": "battery",
+   "score": 8.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-space-one",
+   "aspect": "comfort",
+   "score": 8.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-space-one",
+   "aspect": "mic",
+   "score": 8.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-space-one",
+   "aspect": "reliability",
+   "score": 5.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "anker-space-one",
+   "aspect": "sound",
+   "score": 6.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "aspect": "anc",
+   "score": 8.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "aspect": "battery",
+   "score": 5.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "aspect": "comfort",
+   "score": 8.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "aspect": "mic",
+   "score": 6.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "aspect": "reliability",
+   "score": 6.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "aspect": "sound",
+   "score": 5.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "aspect": "anc",
+   "score": 7.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "aspect": "battery",
+   "score": 6.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "aspect": "comfort",
+   "score": 6.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "aspect": "mic",
+   "score": 5.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "aspect": "reliability",
+   "score": 5.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-max",
+   "aspect": "sound",
+   "score": 5.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "aspect": "anc",
+   "score": 7.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "aspect": "battery",
+   "score": 8.9,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "aspect": "comfort",
+   "score": 5.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "aspect": "mic",
+   "score": 7.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "aspect": "reliability",
+   "score": 7.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "aspect": "sound",
+   "score": 6.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "aspect": "anc",
+   "score": 9.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "aspect": "battery",
+   "score": 9.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "aspect": "comfort",
+   "score": 6.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "aspect": "mic",
+   "score": 7.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "aspect": "reliability",
+   "score": 7.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-powerbeats-pro-2",
+   "aspect": "sound",
+   "score": 6.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "aspect": "anc",
+   "score": 5.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "aspect": "battery",
+   "score": 7.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "aspect": "comfort",
+   "score": 7.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "aspect": "mic",
+   "score": 5.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "aspect": "reliability",
+   "score": 5.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "beats-studio-pro",
+   "aspect": "sound",
+   "score": 8.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "aspect": "anc",
+   "score": 9.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "aspect": "battery",
+   "score": 8.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "aspect": "comfort",
+   "score": 8.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "aspect": "mic",
+   "score": 8.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "aspect": "reliability",
+   "score": 5.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-headphones",
+   "aspect": "sound",
+   "score": 5.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "aspect": "anc",
+   "score": 9.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "aspect": "battery",
+   "score": 9.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "aspect": "comfort",
+   "score": 5.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "aspect": "mic",
+   "score": 6.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "aspect": "reliability",
+   "score": 8.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "bose-qc-ultra-headphones",
+   "aspect": "sound",
+   "score": 5.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "aspect": "anc",
+   "score": 6.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "aspect": "battery",
+   "score": 8.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "aspect": "comfort",
+   "score": 5.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "aspect": "mic",
+   "score": 8.9,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "aspect": "reliability",
+   "score": 6.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "aspect": "sound",
+   "score": 5.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "aspect": "anc",
+   "score": 7.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "aspect": "battery",
+   "score": 5.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "aspect": "comfort",
+   "score": 5.9,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "aspect": "mic",
+   "score": 8.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "aspect": "reliability",
+   "score": 5.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-live-770nc",
+   "aspect": "sound",
+   "score": 7.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "aspect": "anc",
+   "score": 6.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "aspect": "battery",
+   "score": 7.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "aspect": "comfort",
+   "score": 8.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "aspect": "mic",
+   "score": 7.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "aspect": "reliability",
+   "score": 5.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "jbl-tune-770nc",
+   "aspect": "sound",
+   "score": 7.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "nothing-ear",
+   "aspect": "anc",
+   "score": 8.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "nothing-ear",
+   "aspect": "battery",
+   "score": 5.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "nothing-ear",
+   "aspect": "comfort",
+   "score": 8.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "nothing-ear",
+   "aspect": "mic",
+   "score": 7.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "nothing-ear",
+   "aspect": "reliability",
+   "score": 6.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "nothing-ear",
+   "aspect": "sound",
+   "score": 8.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "aspect": "anc",
+   "score": 5.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "aspect": "battery",
+   "score": 8.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "aspect": "comfort",
+   "score": 9.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "aspect": "mic",
+   "score": 8.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "aspect": "reliability",
+   "score": 8.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "aspect": "sound",
+   "score": 8.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "aspect": "anc",
+   "score": 7.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "aspect": "battery",
+   "score": 8.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "aspect": "comfort",
+   "score": 6.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "aspect": "mic",
+   "score": 6.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "aspect": "reliability",
+   "score": 5.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-accentum",
+   "aspect": "sound",
+   "score": 5.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "aspect": "anc",
+   "score": 5.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "aspect": "battery",
+   "score": 7.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "aspect": "comfort",
+   "score": 6.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "aspect": "mic",
+   "score": 8.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "aspect": "reliability",
+   "score": 8.9,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sennheiser-momentum-4",
+   "aspect": "sound",
+   "score": 7.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "aspect": "anc",
+   "score": 6.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "aspect": "battery",
+   "score": 6.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "aspect": "comfort",
+   "score": 7.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "aspect": "mic",
+   "score": 6.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "aspect": "reliability",
+   "score": 8.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wf-1000xm5",
+   "aspect": "sound",
+   "score": 9.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "aspect": "anc",
+   "score": 9.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "aspect": "battery",
+   "score": 6.2,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "aspect": "comfort",
+   "score": 6.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "aspect": "mic",
+   "score": 8.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "aspect": "reliability",
+   "score": 8.4,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm5",
+   "aspect": "sound",
+   "score": 5.0,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "aspect": "anc",
+   "score": 7.8,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "aspect": "battery",
+   "score": 6.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "aspect": "comfort",
+   "score": 6.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "aspect": "mic",
+   "score": 8.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "aspect": "reliability",
+   "score": 8.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-1000xm6",
+   "aspect": "sound",
+   "score": 7.7,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "aspect": "anc",
+   "score": 5.5,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "aspect": "battery",
+   "score": 7.1,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "aspect": "comfort",
+   "score": 8.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "aspect": "mic",
+   "score": 8.3,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "aspect": "reliability",
+   "score": 6.6,
+   "source_count": 1,
+   "is_publishable": false
+  },
+  {
+   "slug": "sony-wh-ch720n",
+   "aspect": "sound",
+   "score": 7.8,
+   "source_count": 1,
+   "is_publishable": false
+  }
+ ],
+ "buzz": [
+  {
+   "slug": "apple-airpods-4-anc",
+   "article": "AirPods",
+   "views_28d": 14113,
+   "views_prev_28d": 14778,
+   "as_of": "2026-12-25"
+  },
+  {
+   "slug": "apple-airpods-max",
+   "article": "AirPods Max",
+   "views_28d": 4670,
+   "views_prev_28d": 4593,
+   "as_of": "2026-12-25"
+  },
+  {
+   "slug": "apple-airpods-pro-3",
+   "article": "AirPods Pro",
+   "views_28d": 12358,
+   "views_prev_28d": 13146,
+   "as_of": "2026-12-25"
+  },
+  {
+   "slug": "google-pixel-buds-pro-2",
+   "article": "Pixel Buds",
+   "views_28d": 1403,
+   "views_prev_28d": 1361,
+   "as_of": "2026-12-25"
+  },
+  {
+   "slug": "samsung-galaxy-buds3-pro",
+   "article": "Samsung Galaxy Buds",
+   "views_28d": 798,
+   "views_prev_28d": 810,
+   "as_of": "2026-12-25"
+  }
+ ]
+}

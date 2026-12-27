@@ -1,0 +1,27 @@
+:root { --bg:#fbfaf8; --card:#fff; --text:#1c1b22; --muted:#63616e; --accent:#4b3fd6; --line:#e4e1ea; }
+@media (prefers-color-scheme: dark) { :root { --bg:#121217; --card:#1b1b22; --text:#eceaf2; --muted:#a19eaf; --accent:#9b92ff; --line:#2e2d38; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,sans-serif; }
+header, main, footer { max-width:780px; margin:0 auto; padding:16px 20px; }
+header { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--line); }
+a { color:var(--accent); }
+.logo { color:var(--text); text-decoration:none; font-size:1.2rem; } .logo b { color:var(--accent); }
+nav a { margin-left:14px; } nav a:first-child { margin-left:0; }
+h1 { line-height:1.2; margin:24px 0 8px; }
+.lede, .muted, footer { color:var(--muted); }
+footer { border-top:1px solid var(--line); margin-top:40px; font-size:.85rem; }
+.banner { margin:0; padding:8px 20px; background:#ffd54a; color:#201a00; text-align:center; font-weight:600; }
+.quiz { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+label { display:grid; gap:4px; font-weight:600; font-size:.9rem; }
+select, button { font:inherit; padding:10px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+button, .button { background:var(--accent); color:var(--bg); border:0; font-weight:600; cursor:pointer; }
+button { grid-column:1/-1; }
+.button { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; }
+.cards { list-style:none; padding:0; display:grid; gap:12px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.card h3, .card p { margin:0 0 4px; }
+.side { display:flex; flex-direction:column; align-items:flex-end; gap:8px; }
+.score { font-size:1.8rem; font-weight:700; } .score small { font-size:.9rem; color:var(--muted); }
+.scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); }
