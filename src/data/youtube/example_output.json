@@ -1,0 +1,133 @@
+[
+  {
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "video_id": "EXAMPLE_VIDEO_ID_1",
+    "title": "Sony WH-1000XM5 Review - The Best ANC Headphones of 2024?",
+    "channel": "MKBHD",
+    "url": "https://www.youtube.com/watch?v=EXAMPLE_VIDEO_ID_1",
+    "view_count": 3200000,
+    "like_count": 85000,
+    "comment_count": 4200,
+    "duration_iso": "PT12M34S",
+    "publish_date": "2023-09-10",
+    "fetched_at": "2024-04-22T10:00:00+00:00",
+    "transcript_available": true,
+    "review_attributes": {
+      "sound_quality": "Exceptional clarity across all frequencies with deep, controlled bass and airy highs. The LDAC codec support elevates the listening experience noticeably on hi-res tracks.",
+      "comfort": "The new flat-fold design with revised ear cup padding is more comfortable for extended sessions than the XM4. The headband sits naturally without hot spots.",
+      "battery_life": "Sony's claimed 30 hours with ANC on holds up in real-world testing. A quick 3-minute charge gives 3 hours of playback — genuinely useful.",
+      "build_quality": "All-plastic construction feels premium enough but lacks the metal accents competitors offer at this price. Hinges and headband adjustments are smooth and rattle-free.",
+      "price_value": "At $350 USD it's at the top of the over-ear market. The feature set justifies it, but bargain hunters should wait for a sale.",
+      "pros": [
+        "Best-in-class active noise cancellation",
+        "30-hour battery life with ANC",
+        "Excellent LDAC hi-res audio support",
+        "Speak-to-Chat auto pause works well",
+        "Comfortable for long listening sessions"
+      ],
+      "cons": [
+        "All-plastic build at a premium price",
+        "Touch controls occasionally misfire",
+        "No physical playback buttons",
+        "Multipoint connection can be finicky"
+      ],
+      "overall_sentiment": "positive",
+      "sentiment_score": 0.88,
+      "parser": "claude"
+    },
+    "text_chunks": [
+      {
+        "chunk_id": "EXAMPLE_VIDEO_ID_1_0",
+        "text": "Welcome back everyone. Today we're taking a deep dive into the Sony WH-1000XM5 — Sony's flagship over-ear noise-cancelling headphones. These sit at the top of their lineup at $350 and they've been my daily driver for the past three weeks. Let me break down everything you need to know.",
+        "metadata": {
+          "video_id": "EXAMPLE_VIDEO_ID_1",
+          "brand": "Sony",
+          "model": "WH-1000XM5",
+          "chunk_index": 0,
+          "total_chunks": 8,
+          "title": "Sony WH-1000XM5 Review - The Best ANC Headphones of 2024?",
+          "channel": "MKBHD",
+          "url": "https://www.youtube.com/watch?v=EXAMPLE_VIDEO_ID_1",
+          "view_count": 3200000,
+          "publish_date": "2023-09-10",
+          "overall_sentiment": "positive"
+        }
+      },
+      {
+        "chunk_id": "EXAMPLE_VIDEO_ID_1_1",
+        "text": "Starting with the design. Sony completely revamped the look compared to the XM4. The ear cups no longer swivel for flat-folding — instead they fold inward, which I actually prefer for travel. The headband is slimmer, the ear cup padding is softer, and the overall aesthetic is cleaner. It does feel like premium plastic, but at this price point some competitors offer metal frames.",
+        "metadata": {
+          "video_id": "EXAMPLE_VIDEO_ID_1",
+          "brand": "Sony",
+          "model": "WH-1000XM5",
+          "chunk_index": 1,
+          "total_chunks": 8,
+          "title": "Sony WH-1000XM5 Review - The Best ANC Headphones of 2024?",
+          "channel": "MKBHD",
+          "url": "https://www.youtube.com/watch?v=EXAMPLE_VIDEO_ID_1",
+          "view_count": 3200000,
+          "publish_date": "2023-09-10",
+          "overall_sentiment": "positive"
+        }
+      }
+    ]
+  },
+  {
+    "brand": "Bose",
+    "model": "QuietComfort 45",
+    "video_id": "EXAMPLE_VIDEO_ID_2",
+    "title": "Bose QuietComfort 45 vs Sony XM5 - Which Should You Buy?",
+    "channel": "The Verge",
+    "url": "https://www.youtube.com/watch?v=EXAMPLE_VIDEO_ID_2",
+    "view_count": 1750000,
+    "like_count": 42000,
+    "comment_count": 2100,
+    "duration_iso": "PT10M15S",
+    "publish_date": "2023-11-02",
+    "fetched_at": "2024-04-22T10:01:00+00:00",
+    "transcript_available": true,
+    "review_attributes": {
+      "sound_quality": "Balanced, natural tuning that audio purists will appreciate. Less V-shaped than Sony — mids are more present which makes vocals and podcasts shine.",
+      "comfort": "Among the most comfortable headphones ever made. Lightweight build and soft ear cushions mean you can wear them for hours without fatigue.",
+      "battery_life": "24 hours rated battery life with ANC on. Good, but Sony's 30 hours is class-leading at this price.",
+      "build_quality": "Premium plastic and metal combination. Feels durable and more refined than the Sony XM5.",
+      "price_value": "Priced at $329 — slightly less than the XM5. Good value if you prioritize comfort and natural sound over raw ANC performance.",
+      "pros": [
+        "Exceptionally comfortable for long sessions",
+        "Balanced, natural sound signature",
+        "Solid build quality with premium materials",
+        "Simple, reliable controls",
+        "24-hour battery life"
+      ],
+      "cons": [
+        "ANC not quite as effective as Sony XM5",
+        "No hi-res audio codec support (no LDAC/aptX)",
+        "Limited EQ adjustment in app",
+        "No auto-pause when removing headphones"
+      ],
+      "overall_sentiment": "positive",
+      "sentiment_score": 0.79,
+      "parser": "claude"
+    },
+    "text_chunks": [
+      {
+        "chunk_id": "EXAMPLE_VIDEO_ID_2_0",
+        "text": "The Bose QuietComfort 45 is Bose's answer to Sony's XM5 dominance. At $329 it's nearly identical in price and competes directly for the same premium buyer. If you're choosing between these two, here's what you need to know.",
+        "metadata": {
+          "video_id": "EXAMPLE_VIDEO_ID_2",
+          "brand": "Bose",
+          "model": "QuietComfort 45",
+          "chunk_index": 0,
+          "total_chunks": 6,
+          "title": "Bose QuietComfort 45 vs Sony XM5 - Which Should You Buy?",
+          "channel": "The Verge",
+          "url": "https://www.youtube.com/watch?v=EXAMPLE_VIDEO_ID_2",
+          "view_count": 1750000,
+          "publish_date": "2023-11-02",
+          "overall_sentiment": "positive"
+        }
+      }
+    ]
+  }
+]

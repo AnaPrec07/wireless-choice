@@ -1,0 +1,33 @@
+bundle:
+  name: wireless_choice
+
+variables:
+  catalog:
+    default: wireless_choice
+
+resources:
+  jobs:
+    wireless_choice_daily:
+      name: wireless_choice_daily
+      max_concurrent_runs: 1
+      tags:
+        project: wireless-choice
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"
+        timezone_id: America/Denver
+        pause_status: PAUSED
+      tasks:
+        - task_key: build
+          spark_python_task:
+            python_file: src/build.py
+            parameters: ["${var.catalog}", "${workspace.file_path}/data"]
+          environment_key: default
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "4"
+
+targets:
+  dev:
+    default: true
+    mode: development

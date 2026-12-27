@@ -1,0 +1,7 @@
+source_id,name,kind,url,license_status,commercial_use
+wikipedia_pageviews,Wikimedia Pageviews API,buzz,https://wikimedia.org/api/rest_v1/,open,true
+sample_scores,Made-up development scores,quality,,sample,false
+editorial,Wireless Choice hands-on and editorial notes,quality,,owned,true
+youtube,YouTube Data API,quality,https://developers.google.com/youtube,pending,false
+google_trends,Google Trends API (alpha),buzz,https://developers.google.com/search/apis/trends,pending,false
+rtings,RTINGS,quality,https://www.rtings.com,pending,false
